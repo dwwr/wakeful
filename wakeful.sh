@@ -40,7 +40,7 @@ log() {
 mic_user_pids() {
   pmset -g assertions | awk '
     /Created for PID:/   { pid = $4; sub(/\./, "", pid) }
-    /Resources:.*audio-in/ { print pid }
+    /Resources:.*(audio-in|MicrophoneDevice)/ { print pid }
   '
 }
 
