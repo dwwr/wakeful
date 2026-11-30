@@ -5,7 +5,7 @@ Keeps your Mac's display awake while Grok Bot is using the microphone, and resto
 ## Install
 
 ```
-cd ~/projects/wakeful
+cd path/to/wakeful   # wherever you cloned or extracted it
 ./install.sh
 ```
 
